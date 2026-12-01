@@ -2,9 +2,9 @@
 
 ## Purpose and execution notes
 
-This plan describes the current COBOL application's observable behavior for stakeholder validation and as a baseline for future Node.js unit and integration tests. It covers the menu, account operations, balance storage, and input boundaries visible in `src/cobol/main.cob`, `src/cobol/operations.cob`, and `src/cobol/data.cob`.
+This plan describes the COBOL application's observable behavior for stakeholder validation and as a behavioral baseline for the Node.js port. It covers the menu, account operations, balance storage, and input boundaries visible in `src/cobol/main.cob`, `src/cobol/operations.cob`, and `src/cobol/data.cob`.
 
-The COBOL program has no automated tests. The cases below have not been executed: record observed outcomes in **Actual Result**, then set **Status (Pass/Fail)** to Pass or Fail. For scenarios requiring a starting balance of `1000.00`, start a fresh process. The balance is held in memory and initialized to `1000.00` at startup.
+The COBOL program has no automated tests, and these stakeholder cases have not been executed against it. Record observed outcomes in **Actual Result**, then set **Status (Pass/Fail)** to Pass or Fail. Automated Node.js tests are available in `src/accounting/index.test.js`. For scenarios requiring a starting balance of `1000.00`, start a fresh process. The balance is held in memory and initialized to `1000.00` at startup.
 
 Amounts and balances are represented as `PIC 9(6)V99` (up to six whole-number digits and two fractional digits). Where the source does not define input validation or overflow behavior, the expected result calls this out for stakeholder agreement rather than prescribing new behavior.
 
