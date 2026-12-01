@@ -106,7 +106,6 @@ sequenceDiagram
         end
     end
 ```
-
 ## Node.js application
 
 The COBOL files above document the legacy implementation. Its Node.js port is in `src/accounting/index.js` and preserves the same menu and in-memory account behavior while validating amounts to protect the balance.
